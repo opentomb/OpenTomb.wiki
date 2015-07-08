@@ -1,8 +1,8 @@
 Required third-party libraries as of right now:
 
 -   Boost (not in the `luastate` branch any more)
--   Bullet
--   Freetype2
+-   Bullet (included as a submodule for fall-back)
+-   Freetype2 (included as a submodule for fall-back)
 -   GLEW (only in the `luastate` branch)
 -   Lua (5.3)
 -   OpenAL (Note: Default Mac OS X version won't work).
