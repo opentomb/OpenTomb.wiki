@@ -1,11 +1,11 @@
 Required third-party libraries as of right now:
 
--   Boost (not in the `luastate` branch any more)
+-   Boost
 -   Bullet (included as a submodule for fall-back)
 -   Freetype2 (included as a submodule for fall-back)
--   GLEW (only in the `luastate` branch)
+-   GLEW
 -   Lua (5.2)
--   [LuaState](https://github.com/stohrendorf/LuaState) (only in `luastate` branch and included as submodule)
+-   [LuaState](https://github.com/stohrendorf/LuaState) (included as a submodule)
 -   Ogg/Vorbis/Vorbisfile
 -   OpenAL (Note: Default Mac OS X version won't work).
 -   OpenGL (obviously)
