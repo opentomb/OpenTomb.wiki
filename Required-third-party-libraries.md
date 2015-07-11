@@ -1,6 +1,5 @@
 Required third-party libraries as of right now:
 
--   Boost
 -   Bullet (included as a submodule for fall-back)
 -   Freetype2 (included as a submodule for fall-back)
 -   GLEW
