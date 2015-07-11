@@ -1,3 +1,5 @@
+**Don't forget to checkout submodules first!**
+
 Required third-party libraries as of right now:
 
 -   Bullet (included as a submodule for fall-back)
