@@ -15,4 +15,4 @@ Required third-party libraries as of right now:
 -   libsndfile
 -   zlib
 
-Issue for proper handling of them is #115.
+Issue for proper handling of them is [#115](https://github.com/opentomb/OpenTomb/issues/115).
